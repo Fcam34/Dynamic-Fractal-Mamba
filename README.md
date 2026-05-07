@@ -27,4 +27,33 @@ Tested with:
 - PyTorch >= 2.0
 - CUDA-compatible GPU is recommended but not required
 
+## Quick Start
+
+Clone the repository and create a clean Python environment:
+
+```bash
+git clone https://github.com/Fcam34/Dynamic-Fractal-Mamba.git
+cd Dynamic-Fractal-Mamba
+
+conda create -n dfmamba python=3.10 -y
+conda activate dfmamba
+
+```
+
+Run the minimal DF-Mamba implementation:
+
+```bash
+python DFmamba.py
+```
+
+Run the time-series forecasting experiment:
+```bash
+python DF-Mamba-TS.py
+```
+Run the spatial transcriptomics experiment:
+```bash
+python DF-Mamba-ST.py
+```
+
+
 ## Citation
