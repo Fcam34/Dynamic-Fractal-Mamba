@@ -2,6 +2,7 @@
 
 Shenglei Fang, Xianfang Sun, You Zhou
 
+
 This is code for paper "Dynamic Fractal Mamba: A Neural Renormalization Group Flow for Scale-Invariant Sequence Modeling" in ICML 2026.
 
 ## Abstract
